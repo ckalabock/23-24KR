@@ -1,0 +1,63 @@
+.technology-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: 0.3s;
+    border-left: 6px solid #ccc;
+}
+
+.technology-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.edit-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.description {
+    margin: 10px 0;
+    color: #444;
+}
+
+.notes-preview {
+    background: #f8f9fa;
+    padding: 8px;
+    border-left: 4px solid #4ecdc4;
+    border-radius: 6px;
+    margin: 10px 0;
+}
+
+.status-info {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.status-not-started {
+    border-left-color: #ff6b6b;
+}
+
+.status-in-progress {
+    border-left-color: #4ecdc4;
+}
+
+.status-completed {
+    border-left-color: #4a90e2;
+}

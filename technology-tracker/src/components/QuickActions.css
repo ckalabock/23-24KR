@@ -1,0 +1,35 @@
+.quick-actions {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.actions-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.action-btn {
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.complete-all {
+    background: #4ecdc4;
+    color: white;
+}
+
+.reset-all {
+    background: #ff6b6b;
+    color: white;
+}
+
+.random-next {
+    background: #4a90e2;
+    color: white;
+}
